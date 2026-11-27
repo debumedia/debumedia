@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @debumedia, a Romanian web design and development company.
+- 👋 Hi, I’m Marius,
 - 👀 I develop websites for a living and I love helping people when I can.
 - 📫 You can reach me at marius@debumedia.ro
 
